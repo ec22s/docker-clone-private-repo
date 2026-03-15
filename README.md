@@ -41,7 +41,7 @@
 
   ```shell
   # 例
-  ssh-keygen -t rsa -f test-deploykey -N "" -C "鍵に関するコメント"
+  ssh-keygen -t rsa -f deploykey -N "" -C "鍵に関するコメント"
   ```
 
 - 対象リポジトリ > Settings > Deploy keys にデプロイキーの公開鍵を登録
